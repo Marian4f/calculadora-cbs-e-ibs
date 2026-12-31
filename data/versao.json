@@ -1,1 +1,1 @@
-{"ambiente":"apr","dataVersaoDb":"2026-11-26","descricaoVersaoApp":"1.7.3-a286b4b3","descricaoVersaoDb":"Ajusta as vigências das tabelas CLASSIF_NBS_INDOP_LC e INDICADOR_OPERACAO_IBS_CBS.","versaoApp":"1.7.3-a286b4b3","versaoDb":"V0074"}
+{"ambiente":"apr","dataVersaoDb":"2026-12-31","descricaoVersaoApp":"1.8.0-316e3018","descricaoVersaoDb":"Antecipar IBS UF/Município e redutor de compras governamentais para 01/01/2027, conforme arts. 4º e 6º do Ato nº 29/2026, e ajustar a CBS para referência de 10,4% sem alíquota própria.","versaoApp":"1.8.0-316e3018","versaoDb":"V0078"}
